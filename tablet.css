@@ -1,0 +1,43 @@
+#navbar{
+    flex-direction: column;
+}
+
+#navbar ul li a{
+    font-size: 1.3rem;
+    padding: 3px 7px;
+    
+}
+
+#home{
+    height: 300px;
+    padding: 3px 50px;
+
+}
+#home::before{
+    height: 441px;
+}
+#home p{
+    font-size: 15px;
+    line-height: 130%;
+}
+#services{
+    flex-direction: column;
+}
+#services .box{
+    padding: 30px;
+    margin: 2px;
+    margin-bottom: 20px;
+}
+
+#products{
+    flex-wrap: wrap;
+}
+#product img{
+    width: 100px;
+    height: auto;
+}
+#contact-box form{
+    width: 40%;
+}
+
+
